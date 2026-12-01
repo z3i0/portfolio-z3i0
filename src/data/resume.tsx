@@ -110,6 +110,18 @@ export const DATA = {
 
   work: [
     {
+      company: "Hadith El Madina",
+      href: "https://hadithelmadina.com/",
+      badges: [],
+      location: "On-site",
+      title: "E-Commerce & Digital Marketing Specialist",
+      logoUrl: "/hadithelmadina-logo.png",
+      start: "Nov 2026",
+      end: "Present",
+      description:
+        "• Managing online sales channels, marketplace listings, and the official e-commerce storefront (hadithelmadina.com).\n• Planning and executing digital marketing campaigns to drive traffic, boost conversions, and expand online customer reach.\n• Overseeing product catalog presentation, pricing updates, and order fulfillment workflows across online platforms.",
+    },
+    {
       company: "Freelance (ERP System Company)",
       href: "#",
       badges: [],
@@ -129,7 +141,7 @@ export const DATA = {
       title: "Operations Manager",
       logoUrl: "/orek.png",
       start: "Oct 2025",
-      end: "Present",
+      end: "Oct 2026",
       description:
         "• Managed daily production workflows and operational logistics, ensuring high-quality output and on-time delivery.\n• Coordinated cross-functional teams and internal communications, developing strong organizational and client-facing processes.\n• Streamlined operations and integrated modern technical solutions to enhance overall workflow efficiency.",
     },
@@ -165,6 +177,104 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "NASA Space Apps Giza",
+      href: "https://spaceappsgiza.org/",
+      dates: "November 2026",
+      active: true,
+      description:
+        "The official local platform for the NASA Space Apps Challenge in Giza, Egypt. Features bilingual (Arabic/English) support, an interactive challenge archive, mission timeline, and community portal for hackathon participants.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "TailwindCSS",
+        "next-intl",
+        "SWR",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://spaceappsgiza.org/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/spaceappsgiza.png",
+      video: "",
+    },
+    {
+      title: "ERP Plan",
+      href: "https://erpplan.xyz/",
+      dates: "2026",
+      active: true,
+      description:
+        "An integrated cloud ERP platform for managing sales, POS, inventory, accounting, e-invoicing, and business operations from one place, featuring a bilingual (Arabic/English) interface and multi-tier subscription plans.",
+      technologies: [
+        "Laravel",
+        "Vue.js",
+        "TailwindCSS",
+        "shadcn-vue",
+        "MySQL",
+        "REST API",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://erpplan.xyz/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/erpplan.png",
+      video: "",
+    },
+    {
+      title: "Hadith El Madina",
+      href: "https://hadithelmadina.com/",
+      dates: "2026",
+      active: true,
+      description:
+        "A bilingual (Arabic/English) e-commerce storefront for home and kitchen appliances, built with a custom theme on Laravel Bagisto and Vue.js. Features category navigation, visual/text search, order tracking, mini-cart, and cash-on-delivery checkout.",
+      technologies: [
+        "Laravel",
+        "Bagisto",
+        "Vue.js",
+        "TailwindCSS",
+        "Vite",
+        "MySQL",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://hadithelmadina.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/hadithelmadina.png",
+      video: "",
+    },
+    {
+      title: "Vibey",
+      href: "https://belley.io/vibey/",
+      dates: "2026",
+      active: true,
+      description:
+        "A fast, local-first infinite canvas and mind-mapping desktop app built with Rust and PixiJS v8. Runs at 60 FPS with atomic plain-text local storage, zero cloud lock-in, and a companion Web Clipper.",
+      technologies: [
+        "Rust",
+        "PixiJS v8",
+        "Local-First",
+        "Web Clipper",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://belley.io/vibey/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/vibey.png",
+      video: "",
+    },
     {
       title: "Shopless",
       href: "https://shopless-bay.vercel.app",
@@ -287,33 +397,6 @@ export const DATA = {
       video: "",
     },
     {
-      title: "PrintMan",
-      href: "https://github.com/z3i0/PrintMan",
-      dates: "August 2026",
-      active: true,
-      description:
-        "Developed a Windows desktop agent that connects Laravel ERP and POS systems to local thermal printers via real-time WebSockets (Laravel Reverb). Implements direct HTML-to-image receipt rendering and raw ESC/POS printing over TCP with DPAPI encryption and offline SQLite logging.",
-      technologies: [
-        "Python",
-        "PySide6",
-        "Laravel Reverb",
-        "WebSockets",
-        "ESC/POS",
-        "Playwright",
-        "SQLite",
-        "Windows DPAPI",
-      ],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/z3i0/PrintMan",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/printman.jpg",
-      video: "",
-    },
-    {
       title: "Adam's Dance Studio",
       href: "https://adamsdancestudio.vercel.app/",
       dates: "February 2026",
@@ -369,6 +452,17 @@ export const DATA = {
   ],
   certificates: [
     {
+      title: "Galactic Team Member — NASA Space Apps Challenge 2026",
+      issuer: "NASA Space Apps Challenge",
+      image: "/nasa-space-apps.jpg",
+      dates: "Nov 14–15, 2026",
+      credentialId: "",
+      description:
+        "Awarded for outstanding participation and efforts to address challenges faced on Earth and in space during the 2026 NASA International Space Apps Challenge.",
+      skills: ["Hackathon", "Space & Earth Data", "Teamwork", "Problem Solving"],
+      link: "",
+    },
+    {
       title: "Programming for Everybody (Getting Started with Python)",
       issuer: "University of Michigan",
       image: "/umich.svg",
@@ -415,6 +509,18 @@ export const DATA_AR = {
     "أنا مطور ويب متكامل و[طالب في تخصص نظم معلومات الأعمال (BIS)](/#education)، شغوف [ببناء تطبيقات ويب حديثة](/#projects) وتحويل الأفكار إلى منتجات حقيقية. أستمتع بالعمل في [تطوير الواجهات الأمامية والخلفية (Full Stack)](/#skills)، واستكشاف التقنيات الجديدة، وتطوير مهاراتي باستمرار. وأسعى دائمًا إلى [اقتناص فرص جديدة للتعلم والبناء](/#contact)، والعمل على [مشاريع مميزة](/#projects) تدفعني للتطور باستمرار.",
   work: [
     {
+      company: "حديث المدينة للأجهزة الكهربائية",
+      href: "https://hadithelmadina.com/",
+      badges: [],
+      location: "حضوريًا",
+      title: "أخصائي التجارة الإلكترونية والتسويق الرقمي",
+      logoUrl: "/hadithelmadina-logo.png",
+      start: "نوفمبر 2026",
+      end: "حتى الآن",
+      description:
+        "• إدارة قنوات البيع عبر الإنترنت ومنصات التجارة الإلكترونية والموقع الرسمي للمتجر (hadithelmadina.com).\n• تخطيط وتنفيذ حملات التسويق الرقمي لزيادة الزيارات ومعدلات التحويل وتوسيع قاعدة العملاء أونلاين.\n• الإشراف على عرض كتالوج المنتجات وتحديث الأسعار وتنسيق متابعة الطلبات عبر المنصات الرقمية.",
+    },
+    {
       company: "Freelance (ERP System Company)",
       href: "#",
       badges: [],
@@ -434,7 +540,7 @@ export const DATA_AR = {
       title: "مدير عمليات",
       logoUrl: "/orek.png",
       start: "أكتوبر 2025",
-      end: "حتى الآن",
+      end: "أكتوبر 2026",
       description:
         "• إدارة العمليات التشغيلية اليومية وسير خطوط الإنتاج والطلبات لضمان أعلى معايير الجودة والالتزام بالمواعيد.\n• تنسيق المهام بين فرق العمل والتواصل الداخلي، وتطوير آليات تنظيمية متقدمة وسلسة في التعامل مع العملاء.\n• تحسين كفاءة العمليات وتوظيف الحلول التقنية الحديثة لأتمتة مسارات العمل ورفع الإنتاجية.",
     },
@@ -470,6 +576,104 @@ export const DATA_AR = {
     },
   ],
   projects: [
+    {
+      title: "NASA Space Apps Giza",
+      href: "https://spaceappsgiza.org/",
+      dates: "نوفمبر 2026",
+      active: true,
+      description:
+        "المنصة الرسمية المحلية لتحدي NASA Space Apps Challenge في الجيزة، مصر. تدعم اللغتين العربية والإنجليزية، وتضم أرشيف التحديات التفاعلي، الجدول الزمني للرحلة، وبوابة المجتمع للمشاركين في الهاكاثون.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "TailwindCSS",
+        "next-intl",
+        "SWR",
+      ],
+      links: [
+        {
+          type: "الموقع",
+          href: "https://spaceappsgiza.org/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/spaceappsgiza.png",
+      video: "",
+    },
+    {
+      title: "ERP Plan",
+      href: "https://erpplan.xyz/",
+      dates: "2026",
+      active: true,
+      description:
+        "نظام إدارة موارد سحابي متكامل (Cloud ERP) لإدارة المبيعات ونقاط البيع (POS) والمخزون والمحاسبة والفوترة الإلكترونية من مكان واحد، مع واجهة ثنائية اللغة (عربي/إنجليزي) وباقات اشتراك متعددة.",
+      technologies: [
+        "Laravel",
+        "Vue.js",
+        "TailwindCSS",
+        "shadcn-vue",
+        "MySQL",
+        "REST API",
+      ],
+      links: [
+        {
+          type: "الموقع",
+          href: "https://erpplan.xyz/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/erpplan.png",
+      video: "",
+    },
+    {
+      title: "حديث المدينة (Hadith El Madina)",
+      href: "https://hadithelmadina.com/",
+      dates: "2026",
+      active: true,
+      description:
+        "متجر إلكتروني ثنائي اللغة (عربي/إنجليزي) لبيع الأجهزة الكهربائية والمنزلية، مبني بثيم مخصص على Laravel Bagisto وVue.js. يضم تصفح الأقسام، البحث النصي وبالصور، تتبع الطلبات، سلة تسوق تفاعلية، والدفع عند الاستلام.",
+      technologies: [
+        "Laravel",
+        "Bagisto",
+        "Vue.js",
+        "TailwindCSS",
+        "Vite",
+        "MySQL",
+      ],
+      links: [
+        {
+          type: "الموقع",
+          href: "https://hadithelmadina.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/hadithelmadina.png",
+      video: "",
+    },
+    {
+      title: "Vibey",
+      href: "https://belley.io/vibey/",
+      dates: "2026",
+      active: true,
+      description:
+        "تطبيق سطح مكتب سريع للّوحة اللانهائية والخرائط الذهنية بنهج Local-First، مبني باستخدام Rust وPixiJS v8. يعمل بسرعة 60 إطارًا في الثانية مع تخزين محلي في ملفات نصية بدون قيود سحابية، وإضافة Web Clipper مرافقة.",
+      technologies: [
+        "Rust",
+        "PixiJS v8",
+        "Local-First",
+        "Web Clipper",
+      ],
+      links: [
+        {
+          type: "الموقع",
+          href: "https://belley.io/vibey/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/vibey.png",
+      video: "",
+    },
     {
       title: "Shopless",
       href: "https://shopless-bay.vercel.app",
@@ -592,33 +796,6 @@ export const DATA_AR = {
       video: "",
     },
     {
-      title: "PrintMan",
-      href: "https://github.com/z3i0/PrintMan",
-      dates: "أغسطس 2026",
-      active: true,
-      description:
-        "برنامج لسطح المكتب لنظام Windows يربط أنظمة ERP ونقاط البيع المبنية بـ Laravel بالطابعات الحرارية المحلية عبر WebSockets لحظية (Laravel Reverb). يُصيّر إيصالات HTML ويطبعها فوريًا بأوامر ESC/POS عبر TCP مع تشفير DPAPI وسجل طباعة محلي عبر SQLite.",
-      technologies: [
-        "Python",
-        "PySide6",
-        "Laravel Reverb",
-        "WebSockets",
-        "ESC/POS",
-        "Playwright",
-        "SQLite",
-        "Windows DPAPI",
-      ],
-      links: [
-        {
-          type: "الكود",
-          href: "https://github.com/z3i0/PrintMan",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/printman.jpg",
-      video: "",
-    },
-    {
       title: "Adam's Dance Studio",
       href: "https://adamsdancestudio.vercel.app/",
       dates: "فبراير 2026",
@@ -673,6 +850,17 @@ export const DATA_AR = {
     },
   ],
   certificates: [
+    {
+      title: "Galactic Team Member — NASA Space Apps Challenge 2026",
+      issuer: "تحدي ناسا لتطبيقات الفضاء (NASA Space Apps Challenge)",
+      image: "/nasa-space-apps.jpg",
+      dates: "14–15 نوفمبر 2026",
+      credentialId: "",
+      description:
+        "شهادة تقدير للمشاركة المتميزة والجهود المبذولة في ابتكار حلول للتحديات التي تواجه كوكب الأرض والفضاء خلال تحدي NASA Space Apps Challenge لعام 2026.",
+      skills: ["هاكاثون", "بيانات الفضاء والأرض", "العمل الجماعي", "حل المشكلات"],
+      link: "",
+    },
     {
       title: "Programming for Everybody (Getting Started with Python)",
       issuer: "جامعة ميشيغان",
