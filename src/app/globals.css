@@ -143,34 +143,6 @@
     @apply bg-background text-foreground;
   }
 
-  [dir="rtl"],
-  [dir="rtl"] body,
-  [dir="rtl"] .font-sans,
-  [dir="rtl"] h1,
-  [dir="rtl"] h2,
-  [dir="rtl"] h3,
-  [dir="rtl"] h4,
-  [dir="rtl"] h5,
-  [dir="rtl"] h6,
-  [dir="rtl"] p,
-  [dir="rtl"] span,
-  [dir="rtl"] a,
-  [dir="rtl"] button,
-  [dir="rtl"] input,
-  [dir="rtl"] label {
-    font-family: var(--font-arabic), system-ui, -apple-system, sans-serif;
-  }
-
-  [dir="rtl"] h1,
-  [dir="rtl"] h2,
-  [dir="rtl"] h3,
-  [dir="rtl"] h4,
-  [dir="rtl"] h5,
-  [dir="rtl"] h6,
-  [dir="rtl"] .tracking-tighter {
-    letter-spacing: normal;
-  }
-
   /* Shiki dual theme support */
   .shiki,
   .shiki span {
@@ -282,4 +254,55 @@
     @apply border-b-0;
   }
 
+}
+
+[dir="rtl"],
+[dir="rtl"] body,
+[dir="rtl"] .font-sans,
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6,
+[dir="rtl"] p,
+[dir="rtl"] span,
+[dir="rtl"] a,
+[dir="rtl"] button,
+[dir="rtl"] input,
+[dir="rtl"] label {
+  font-family: var(--font-arabic), system-ui, -apple-system, sans-serif;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6 {
+  font-family: var(--font-arabic-display), var(--font-arabic), system-ui, -apple-system, sans-serif;
+  font-feature-settings: "ss01" 1;
+  letter-spacing: normal;
+}
+
+[dir="rtl"] h1 span,
+[dir="rtl"] h2 span,
+[dir="rtl"] h3 span,
+[dir="rtl"] h4 span {
+  font-family: inherit;
+  font-feature-settings: inherit;
+}
+
+[dir="rtl"] #work h3,
+[dir="rtl"] #work h3 * {
+  font-family: var(--font-arabic), system-ui, -apple-system, sans-serif;
+  font-feature-settings: normal;
+}
+
+[dir="rtl"] .tracking-tighter {
+  letter-spacing: normal;
+}
+
+[dir="rtl"] .font-mursala {
+  font-feature-settings: "ss01" 1;
 }

@@ -5,7 +5,8 @@ import { LanguageProvider } from "@/context/language-context";
 import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 
@@ -21,10 +22,67 @@ const geistMono = Geist_Mono({
   variable: "--font-mono",
 });
 
-const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
-  subsets: ["arabic"],
-  weight: ["300", "400", "500", "600", "700"],
+const thmanyahSans = localFont({
+  src: [
+    {
+      path: "./fonts/thmanyah/thmanyahsans-Light.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah/thmanyahsans-Regular.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah/thmanyahsans-Medium.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah/thmanyahsans-Bold.woff2",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah/thmanyahsans-Black.woff2",
+      weight: "900",
+      style: "normal",
+    },
+  ],
   variable: "--font-arabic",
+  display: "swap",
+});
+
+const thmanyahSerifDisplay = localFont({
+  src: [
+    {
+      path: "./fonts/thmanyah-display/thmanyahserifdisplay-Light.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah-display/thmanyahserifdisplay-Regular.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah-display/thmanyahserifdisplay-Medium.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah-display/thmanyahserifdisplay-Bold.woff2",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/thmanyah-display/thmanyahserifdisplay-Black.woff2",
+      weight: "900",
+      style: "normal",
+    },
+  ],
+  variable: "--font-arabic-display",
   display: "swap",
 });
 
@@ -70,16 +128,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={cn(
+        geist.variable,
+        geistMono.variable,
+        thmanyahSans.variable,
+        thmanyahSerifDisplay.variable
+      )}
+    >
       <head>
         <link rel="preload" as="image" href="/me.webp" type="image/webp" fetchPriority="high" />
       </head>
       <body
         className={cn(
-          "min-h-screen bg-background font-sans antialiased relative",
-          geist.variable,
-          geistMono.variable,
-          ibmPlexSansArabic.variable
+          "min-h-screen bg-background font-sans antialiased relative"
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="light">

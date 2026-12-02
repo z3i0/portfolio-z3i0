@@ -1,12 +1,30 @@
 import { Icons } from "@/components/icons";
 import {
   HomeIcon,
-  Box,
-  Layers,
   Network,
   ShieldCheck,
-  Server,
+  Database,
+  Radio,
 } from "lucide-react";
+import { Typescript } from "@/components/ui/svgs/typescript";
+import { Docker } from "@/components/ui/svgs/docker";
+import { Rust } from "@/components/ui/svgs/rust";
+import { Vite } from "@/components/ui/svgs/vite";
+import { Nginx } from "@/components/ui/svgs/nginx";
+import { Vercel } from "@/components/ui/svgs/vercel";
+import { Nestjs } from "@/components/ui/svgs/nestjs";
+import { Express } from "@/components/ui/svgs/express";
+import { Inertia } from "@/components/ui/svgs/inertia";
+import { Shadcnui } from "@/components/ui/svgs/shadcnui";
+import { Framer } from "@/components/ui/svgs/framer";
+import { Tauri } from "@/components/ui/svgs/tauri";
+import { Qt } from "@/components/ui/svgs/qt";
+import { Webrtc } from "@/components/ui/svgs/webrtc";
+import { Ffmpeg } from "@/components/ui/svgs/ffmpeg";
+import { Discord } from "@/components/ui/svgs/discord";
+import { Sqlite } from "@/components/ui/svgs/sqlite";
+import { Pnpm } from "@/components/ui/svgs/pnpm";
+import { Pm2 } from "@/components/ui/svgs/pm2";
 import { Php } from "@/components/ui/svgs/php";
 import { Laravel } from "@/components/ui/svgs/laravel";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
@@ -40,42 +58,61 @@ export const DATA = {
     "I’m a full-stack developer and [BIS student](/#education) passionate about [building modern web applications](/#projects) and turning ideas into real-world products. I enjoy working across both [frontend and backend development](/#skills), exploring new technologies, and constantly improving my skills. I’m always looking for [opportunities to learn and build](/#contact) while tackling [challenging projects](/#projects) that push me to grow.",
   avatarUrl: "/me.webp",
   skills: [
-    // Backend
+    // Backend & Systems
+    { name: "TypeScript", category: "Backend", icon: Typescript },
     { name: "PHP", category: "Backend", icon: Php },
     { name: "Laravel", category: "Backend", icon: Laravel },
+    { name: "NestJS", category: "Backend", icon: Nestjs },
     { name: "Node.js", category: "Backend", icon: Nodejs },
+    { name: "Express", category: "Backend", icon: Express },
     { name: "Python", category: "Backend", icon: Python },
     { name: "Django", category: "Backend", icon: Django },
-    { name: "OOP", category: "Backend", icon: Box },
-    { name: "MVC Architecture", category: "Backend", icon: Layers },
+    { name: "Rust", category: "Backend", icon: Rust },
 
     // Frontend
     { name: "Next.js", category: "Frontend", icon: Icons.nextjs },
-    { name: "React.js", category: "Frontend", icon: ReactLight },
+    { name: "React", category: "Frontend", icon: ReactLight },
     { name: "Vue.js", category: "Frontend", icon: Vue },
     { name: "JavaScript", category: "Frontend", icon: Javascript },
     { name: "Tailwind CSS", category: "Frontend", icon: Icons.tailwindcss },
-    { name: "Bootstrap", category: "Frontend", icon: Bootstrap },
+    { name: "shadcn/ui", category: "Frontend", icon: Shadcnui },
+    { name: "Framer Motion", category: "Frontend", icon: Framer },
+    { name: "Zustand", category: "Frontend", icon: Database },
+    { name: "Inertia.js", category: "Frontend", icon: Inertia },
+    { name: "Vite", category: "Frontend", icon: Vite },
     { name: "HTML5", category: "Frontend", icon: Html5 },
     { name: "CSS3", category: "Frontend", icon: Css3 },
+
+    // Desktop & Automation
+    { name: "Tauri", category: "Desktop & Automation", icon: Tauri },
+    { name: "PySide6", category: "Desktop & Automation", icon: Qt },
+    { name: "FFmpeg", category: "Desktop & Automation", icon: Ffmpeg },
+    { name: "Discord.js", category: "Desktop & Automation", icon: Discord },
+    { name: "WebRTC", category: "Desktop & Automation", icon: Webrtc },
 
     // Databases
     { name: "PostgreSQL", category: "Databases", icon: Postgresql },
     { name: "MySQL", category: "Databases", icon: Mysql },
+    { name: "SQLite", category: "Databases", icon: Sqlite },
     { name: "MongoDB", category: "Databases", icon: Mongodb },
     { name: "Redis", category: "Databases", icon: Redis },
 
-    // APIs & Security
-    { name: "RESTful APIs", category: "APIs & Auth", icon: Network },
-    { name: "Authentication (JWT / Sanctum)", category: "APIs & Auth", icon: ShieldCheck },
+    // APIs & Auth
+    { name: "REST APIs", category: "APIs & Auth", icon: Network },
+    { name: "WebSockets", category: "APIs & Auth", icon: Radio },
+    { name: "JWT Auth", category: "APIs & Auth", icon: ShieldCheck },
 
     // Tools & DevOps
+    { name: "Docker", category: "Tools & DevOps", icon: Docker },
     { name: "Git", category: "Tools & DevOps", icon: Git },
     { name: "GitHub", category: "Tools & DevOps", icon: Icons.github },
+    { name: "Linux", category: "Tools & DevOps", icon: Linux },
+    { name: "Nginx", category: "Tools & DevOps", icon: Nginx },
+    { name: "Vercel", category: "Tools & DevOps", icon: Vercel },
+    { name: "PM2", category: "Tools & DevOps", icon: Pm2 },
+    { name: "pnpm", category: "Tools & DevOps", icon: Pnpm },
     { name: "Postman", category: "Tools & DevOps", icon: Postman },
     { name: "Composer", category: "Tools & DevOps", icon: Composer },
-    { name: "Linux", category: "Tools & DevOps", icon: Linux },
-    { name: "VPS Deployment", category: "Tools & DevOps", icon: Server },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -95,6 +132,13 @@ export const DATA = {
         name: "LinkedIn",
         url: "https://dub.sh/z3i0-linkedin",
         icon: Icons.linkedin,
+
+        navbar: true,
+      },
+      Instagram: {
+        name: "Instagram",
+        url: "https://www.instagram.com/zedohany/",
+        icon: Icons.instagram,
 
         navbar: true,
       },
